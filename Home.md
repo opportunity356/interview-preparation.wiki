@@ -7,3 +7,9 @@
 6. [topcoders tutorials](https://www.topcoder.com/community/data-science/data-science-tutorials/)
 7. [algosaurus](http://algosaur.us/)
 8. http://codeforces.com/blog/entry/15729
+
+# Задачи
+1. [HackerRank](https://www.hackerrank.com)
+2. [TopCoder](https://www.topcoder.com)
+3. [CodeForces](https://www.codeforces.com)
+4. [важно для структурирования первой части подготовки](http://www.hiredintech.com/algorithm-design/the-algorithm-design-canvas/)
