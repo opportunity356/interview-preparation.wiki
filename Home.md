@@ -8,7 +8,7 @@
 7. [algosaurus](http://algosaur.us/)
 8. http://codeforces.com/blog/entry/15729
 
-# Задачи
+# Сайты с задачами
 1. [HackerRank](https://www.hackerrank.com)
 2. [TopCoder](https://www.topcoder.com)
 3. [CodeForces](https://www.codeforces.com)
