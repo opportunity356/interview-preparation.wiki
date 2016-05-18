@@ -9,7 +9,8 @@
 8. http://codeforces.com/blog/entry/15729
 
 # Сайты с задачами
-1. [HackerRank](https://www.hackerrank.com)
+1. [**HackerRank**](https://www.hackerrank.com)
+2. [**Careercup**](https://www.careercup.com/)
 2. [TopCoder](https://www.topcoder.com)
 3. [CodeForces](https://www.codeforces.com)
 4. [важно для структурирования первой части подготовки](http://www.hiredintech.com/algorithm-design/the-algorithm-design-canvas/)
